@@ -186,16 +186,16 @@ Overall, the Red List connects species-level biological research with broader co
 
 The following table records completion of the eight-part IUCN Red List training programme.
 
-| Training component | Result |
-|---|---:|
-| Module 1: Introduction to the IUCN Red List | 100% |
-| Module 2: IUCN Red List Assessments | 100% |
-| Module 3: IUCN Red List Categories and Criteria | 94.79% |
-| Module 4: Supporting Information for IUCN Red List Assessments | 87.50% |
-| Module 5: IUCN Red List Mapping Standards | 100% |
-| Module 6: IUCN Species Information Service | Certificate obtained; no score displayed |
-| Module 7: Regional IUCN Red List Assessments | 100% |
-| Module 8: IUCN Red List Examination | 78% |
+| Training component | Result | Certificate
+|---|---:|---:|
+| Module 1: Introduction to the IUCN Red List | 100% | - |
+| Module 2: IUCN Red List Assessments | 100% | - |
+| Module 3: IUCN Red List Categories and Criteria | 94.79% | - |
+| Module 4: Supporting Information for IUCN Red List Assessments | 87.50% | - |
+| Module 5: IUCN Red List Mapping Standards | 100% | - |
+| Module 6: IUCN Species Information Service | Certificate obtained; no score displayed | - |
+| Module 7: Regional IUCN Red List Assessments | 100% | - |
+| Module 8: IUCN Red List Examination | 78% | - |
 
 ## 14. Further Reading and Official Guidance
 
