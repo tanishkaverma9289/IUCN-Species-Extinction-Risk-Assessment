@@ -157,7 +157,7 @@ This highlights an important distinction: extinction-risk assessment identifies 
 
 The following diagram summarises how biological evidence is converted into an extinction-risk assessment and how the resulting information can support conservation.
 
-<img src="./iucn-assessment-to-conservation.webp.jpg" width="100%">
+<img src="./images/iucn-assessment-to-conservation.webp.jpg" width="100%">
 
 ## 11. Limitations and Considerations
 
