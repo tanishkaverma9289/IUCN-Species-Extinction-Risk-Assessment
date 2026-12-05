@@ -157,7 +157,7 @@ This highlights an important distinction: extinction-risk assessment identifies 
 
 The following diagram summarises how biological evidence is converted into an extinction-risk assessment and how the resulting information can support conservation.
 
-<img src="./images/iucn-assessment-to-conservation.webp.jpg" width="100%">
+<img src="./iucn-assessment-to-conservation.webp.jpg" width="100%">
 
 ## 11. Limitations and Considerations
 
@@ -188,7 +188,7 @@ The following table records completion of the eight-part IUCN Red List training 
 
 | Training component | Result | Certificate
 |---|---:|---:|
-| Module 1: Introduction to the IUCN Red List | 100% | [-](images/iucn-assessment-to-conservation.webp.jpg) |
+| Module 1: Introduction to the IUCN Red List | 100% | |
 | Module 2: IUCN Red List Assessments | 100% | - |
 | Module 3: IUCN Red List Categories and Criteria | 94.79% | - |
 | Module 4: Supporting Information for IUCN Red List Assessments | 87.50% | - |
