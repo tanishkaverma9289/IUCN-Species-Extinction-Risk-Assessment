@@ -157,21 +157,7 @@ This highlights an important distinction: extinction-risk assessment identifies 
 
 The following diagram summarises how biological evidence is converted into an extinction-risk assessment and how the resulting information can support conservation.
 
-```mermaid
-flowchart TD
-    A["Species and Taxonomic Information"] --> B["Evidence Collection"]
-    B --> C["Population, Distribution, Habitat and Threats"]
-    C --> D["Data Quality and Uncertainty Evaluation"]
-    D --> E["Apply IUCN Criteria A–E"]
-    E --> F["Assign Red List Category"]
-    F --> G["Documentation and Expert Review"]
-    G --> H["Published Red List Assessment"]
-    H --> I["Biodiversity Monitoring"]
-    H --> J["Conservation Planning and Policy"]
-    H --> K["Research and Environmental Assessment"]
-    I --> L["Reassessment as New Evidence Emerges"]
-    L --> B
-```
+<img src="./iucn-assessment-to-conservation.webp.jpg" width="100%">
 
 ## 11. Limitations and Considerations
 
