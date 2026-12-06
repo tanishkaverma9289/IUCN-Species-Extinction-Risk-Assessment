@@ -188,14 +188,14 @@ The following table records completion of the eight-part IUCN Red List training 
 
 | Training component | Result | Certificate
 |---|---:|---:|
-| Module 1: Introduction to the IUCN Red List | 100% | [View Certificate](certificates/module_01.pdf) |
-| Module 2: IUCN Red List Assessments | 100% | [View Certificate](certificates/module_02.pdf) |
-| Module 3: IUCN Red List Categories and Criteria | 94.79% | [View Certificate](certificates/module_03.pdf) |
-| Module 4: Supporting Information for IUCN Red List Assessments | 87.50% | [View Certificate](certificates/module_04.pdf) |
-| Module 5: IUCN Red List Mapping Standards | 100% | [View Certificate](certificates/module_05.pdf) |
-| Module 6: IUCN Species Information Service | Certificate obtained; no score displayed | [View Certificate](certificates/module_06.pdf) |
-| Module 7: Regional IUCN Red List Assessments | 100% | [View Certificate](certificates/module_07.pdf) |
-| Module 8: IUCN Red List Examination | 78% | [View Certificate](certificates/module_08.pdf) |
+| Module 1: Introduction to the IUCN Red List | 100% | [View Certificate](certificates/Module_01.pdf) |
+| Module 2: IUCN Red List Assessments | 100% | [View Certificate](certificates/Module_02.pdf) |
+| Module 3: IUCN Red List Categories and Criteria | 94.79% | [View Certificate](certificates/Module_03.pdf) |
+| Module 4: Supporting Information for IUCN Red List Assessments | 87.50% | [View Certificate](certificates/Module_04.pdf) |
+| Module 5: IUCN Red List Mapping Standards | 100% | [View Certificate](certificates/Module_05.pdf) |
+| Module 6: IUCN Species Information Service | Certificate obtained; no score displayed | [View Certificate](certificates/Module_06.pdf) |
+| Module 7: Regional IUCN Red List Assessments | 100% | [View Certificate](certificates/Module_07.pdf) |
+| Module 8: IUCN Red List Examination | 78% | [View Certificate](certificates/Module_08.pdf) |
 
 ## 14. Further Reading and Official Guidance
 
